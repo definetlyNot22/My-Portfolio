@@ -8,7 +8,7 @@ A modern, responsive, and interactive portfolio built with **React + Vite** feat
 
 <br>
 
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Visit_Portfolio-8B5CF6?style=for-the-badge)](YOUR_LIVE_URL)
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Visit_Portfolio-8B5CF6?style=for-the-badge)](https://definetlynot22-07.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/definetlyNot22/My-Portfolio)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite)
@@ -203,11 +203,8 @@ npm run preview
 
 # 🤝 Connect With Me
 
-- 💼 LinkedIn — *(Add your LinkedIn URL)*
 - 💻 GitHub — https://github.com/definetlyNot22
-- 🧩 LeetCode — *(Add your profile)*
-- ⚔️ Codeforces — *(Add your profile)*
-- 📧 Email — *(Add your email)*
+- 📧 Email — *(nilanshums7@gmail.com)*
 
 ---
 
