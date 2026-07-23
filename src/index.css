@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0A0A18;
+  --color-surface: #14142A;
+  --color-line: #2A2A45;
+  --color-violet: #8B5CF6;
+  --color-pink: #EC4899;
+  --color-blue: #38BDF8;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  background-color: var(--color-ink);
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(139, 92, 246, 0.18), transparent 35%),
+    radial-gradient(circle at 85% 10%, rgba(56, 189, 248, 0.12), transparent 30%),
+    radial-gradient(1px 1px at 20% 30%, white 100%, transparent),
+    radial-gradient(1px 1px at 70% 15%, white 100%, transparent),
+    radial-gradient(1px 1px at 45% 60%, white 100%, transparent),
+    radial-gradient(1px 1px at 90% 70%, white 100%, transparent),
+    radial-gradient(1px 1px at 30% 80%, white 100%, transparent);
+  background-repeat: no-repeat, no-repeat, repeat, repeat, repeat, repeat, repeat;
+  background-size: cover, cover, 250px 250px, 300px 300px, 280px 280px, 320px 320px, 260px 260px;
+  color: #E7E9EE;
+  min-height: 100vh;
+}
+
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.6s ease-out forwards;
+}
