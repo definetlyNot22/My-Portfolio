@@ -1,6 +1,12 @@
 function Projects() {
   const projects = [
     {
+        id: "005",
+        title: "TriHealth AI",
+        desc: "Full-stack AI healthcare platform featuring intelligent recommendation logic, serverless FastAPI backend, and persistent PostgreSQL appointment scheduling with instant QR confirmation.",
+        tags: ["FastAPI", "PostgreSQL", "React", "TypeScript", "Tailwind CSS", "Vercel"],
+    },
+    {
       id: "004",
       title: "Personal Portfolio Website",
       desc: "This site — a React + Vite + Tailwind portfolio with a terminal-style hero and a commit-log timeline for projects.",
